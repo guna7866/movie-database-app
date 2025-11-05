@@ -3,6 +3,7 @@ import {Link} from 'react-router-dom'
 import './index.css'
 
 const MovieCard = props => {
+
   const {movieDetails} = props
   const {id, title, posterPath, voteAverage} = movieDetails
 

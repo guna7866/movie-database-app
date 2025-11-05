@@ -3,6 +3,7 @@ import SearchMoviesContext from '../../context/SearchMoviesContext'
 import './index.css'
 
 const NavBar = props => {
+
   const renderSearchBar = () => (
     <SearchMoviesContext.Consumer>
       {value => {

@@ -5,14 +5,11 @@ import Popular from './components/Popular'
 import TopRated from './components/TopRated'
 import Upcoming from './components/Upcoming'
 import SearchQuery from './components/SearchQuery'
-
 import SearchMoviesContext from './context/SearchMoviesContext'
-
 import './App.css'
 
 const API_KEY = 'f32b79895b21468afbdd6d5342cbf3da'
 
-// write your code here
 const App = () => {
   const [searchResponse, setSearchResponse] = useState({})
   const [apiStatus, setApiStatus] = useState('INITIAL')
