@@ -1,7 +1,5 @@
 import {Link, withRouter} from 'react-router-dom'
-
 import SearchMoviesContext from '../../context/SearchMoviesContext'
-
 import './index.css'
 
 const NavBar = props => {

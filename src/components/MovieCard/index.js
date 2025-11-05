@@ -1,3 +1,4 @@
+//index.js
 import {Link} from 'react-router-dom'
 import './index.css'
 

@@ -3,7 +3,6 @@ import Loader from 'react-loader-spinner'
 import MovieCard from '../MovieCard'
 import NavBar from '../NavBar'
 import Pagination from '../Pagination'
-
 import SearchMoviesContext from '../../context/SearchMoviesContext'
 
 import './index.css'

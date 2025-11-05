@@ -4,7 +4,6 @@ import Loader from 'react-loader-spinner'
 import MovieCard from '../MovieCard'
 import NavBar from '../NavBar'
 import Pagination from '../Pagination'
-
 import './index.css'
 
 class Upcoming extends React.Component {
